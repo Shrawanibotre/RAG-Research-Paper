@@ -218,9 +218,7 @@ ollama list  # Should show tinyllama or mistral
 - [RAG Fundamentals](https://arxiv.org/abs/2005.11401) — Lewis et al.
 - [Ollama Models](https://ollama.ai/library)
 
-## 📝 License
 
-MIT
 
 ## 🤝 Contributing
 
